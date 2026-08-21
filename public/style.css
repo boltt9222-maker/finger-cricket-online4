@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+body{margin:0;background:#07101f;color:#fff;font-family:Arial,sans-serif}
+button,input{font:inherit}
+button{cursor:pointer}
+.app{max-width:680px;margin:auto;min-height:100vh}
+.screen{display:none;min-height:100vh;padding:22px 15px;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+.screen.active{display:flex}
+.logo{font-size:86px}
+h1{font-size:40px;margin:10px 0}
+h2{font-size:32px;margin:8px}
+p{opacity:.86}
+input{width:min(430px,100%);padding:15px;margin:5px;border:1px solid #35435f;border-radius:12px;background:#121b2e;color:#fff;font-size:16px;outline:none}
+input:focus{border-color:#d4af37}
+.primary,.secondary,.tossChoice{padding:14px 20px;border:0;border-radius:13px;font-weight:800;margin:5px}
+.primary{background:#d4af37;color:#111}
+.secondary,.tossChoice{background:#263652;color:#fff}
+.wide{width:min(430px,100%)}
+.exit,.exitSmall{background:#9f2e2e;color:#fff;border:0;border-radius:10px;font-weight:700;padding:10px 14px;margin-top:20px}
+.exitSmall{margin:0}
+.divider{opacity:.5;margin:10px}
+.code{font-size:48px;letter-spacing:8px;font-weight:900;background:#121b2e;padding:20px 25px;border-radius:18px;margin:15px}
+.statusCard{width:min(430px,100%);background:#121b2e;border:1px solid #30405d;border-radius:15px;padding:15px;text-align:left;line-height:2}
+.error{color:#ff8f8f;min-height:22px}
+.coin{font-size:120px;margin:20px}
+.coin.flipping{animation:flip 1.8s ease-in-out}
+@keyframes flip{0%{transform:rotateY(0) scale(1)}25%{transform:rotateY(720deg) scale(1.1)}50%{transform:rotateY(1440deg) scale(.95)}75%{transform:rotateY(2160deg) scale(1.08)}100%{transform:rotateY(2520deg) scale(1)}}
+.hidden{display:none!important}
+.resultCard{background:#121b2e;border:1px solid #30405d;border-radius:15px;padding:18px;width:min(430px,100%);margin:10px}
+#coinResult{font-size:28px;font-weight:900}
+#batBallArea{margin-top:10px}
+.gameHeader{width:100%;display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-bottom:10px}
+.gameHeader b{margin-right:auto}
+.gameHeader button{border:0;border-radius:9px;padding:9px}
+.roles{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}
+.role{background:#121b2e;border:1px solid #30405d;border-radius:15px;padding:13px}
+.role strong{display:block;margin-top:5px}
+.scoreCard{width:100%;font-size:52px;margin:10px;background:#121b2e;border:1px solid #30405d;border-radius:15px;padding:15px}
+.scoreCard small{display:block;font-size:15px}
+.need{font-weight:900;font-size:20px;min-height:25px}
+.comment{width:100%;margin:7px;background:#121b2e;border:1px solid #30405d;border-radius:15px;padding:13px;min-height:48px}
+.connection{font-size:13px;margin:4px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:9px}
+.nums button{font-size:28px;min-height:70px;border:0;border-radius:13px;background:#263652;color:#fff;font-weight:900}
+.nums button:disabled{opacity:.4}
+.history{width:100%;margin-top:12px;background:#121b2e;border:1px solid #30405d;border-radius:15px;padding:13px;min-height:70px}
+.history h4{margin:0 0 8px}
+.ballitem{display:inline-flex;width:32px;height:32px;border-radius:50%;background:#293b5c;align-items:center;justify-content:center;margin:3px}
+.ballitem.w{background:#b93b3b}
+.final{background:#121b2e;border-radius:15px;padding:20px;width:100%;font-size:25px}
+.trophy{font-size:80px}
+@media(max-width:480px){h1{font-size:34px}.code{font-size:36px}.scoreCard{font-size:45px}.nums button{min-height:62px}}
+
+.modeHint{font-size:13px;opacity:.65;max-width:430px;line-height:1.5}

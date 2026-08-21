@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finger Cricket Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+<section id="home" class="screen active">
+  <div class="logo">🏏</div>
+  <h1>FINGER CRICKET</h1>
+  <p>Online 2-player cricket</p>
+
+  <input id="name" maxlength="20" placeholder="Your name" autocomplete="name">
+
+  <button class="primary wide" id="singleBtn">SINGLE DEVICE</button>
+  <button class="primary wide" id="createBtn">TWO DEVICES — CREATE GAME</button>
+
+  <div class="divider">OR</div>
+
+  <input id="room" maxlength="8" placeholder="Room code" autocomplete="off">
+  <button class="secondary wide" id="joinBtn">TWO DEVICES — JOIN GAME</button>
+
+  <p id="homeError" class="error"></p>
+  <p class="modeHint">Single Device = pass-and-play on one phone/PC. Two Devices = online multiplayer.</p>
+</section>
+
+<section id="lobby" class="screen">
+  <h2>GAME ROOM</h2>
+  <div class="code" id="code">------</div>
+  <button class="secondary" id="copyBtn">COPY ROOM CODE</button>
+  <div class="statusCard">
+    <div id="p1Status">⚪ Player 1</div>
+    <div id="p2Status">⚪ Player 2</div>
+  </div>
+  <p id="lobbyText">Waiting for Player 2...</p>
+  <button class="exit" id="lobbyExit">EXIT</button>
+</section>
+
+<section id="toss" class="screen">
+  <h2>🪙 TOSS</h2>
+  <p id="tossText">Player 1: choose Heads or Tails.</p>
+
+  <div id="callArea">
+    <button class="tossChoice" data-call="heads">HEADS</button>
+    <button class="tossChoice" data-call="tails">TAILS</button>
+  </div>
+
+  <div id="coin" class="coin hidden">🪙</div>
+
+  <button class="primary hidden" id="flipBtn">TOSS COIN</button>
+
+  <div id="tossResult" class="resultCard hidden">
+    <div id="coinResult"></div>
+    <h3 id="tossWinner"></h3>
+  </div>
+
+  <div id="batBallArea" class="hidden">
+    <button class="primary" data-choice="bat">🏏 BAT</button>
+    <button class="primary" data-choice="ball">🎯 BALL</button>
+  </div>
+
+  <button class="exit" id="tossExit">EXIT</button>
+</section>
+
+<section id="game" class="screen">
+  <div class="gameHeader">
+    <b id="innings">1ST INNINGS</b>
+    <button id="soundBtn">🔊</button>
+    <button class="exitSmall" id="gameExit">EXIT</button>
+  </div>
+
+  <div class="roles">
+    <div class="role">
+      🏏 BATTER
+      <strong id="batter">-</strong>
+    </div>
+    <div class="role">
+      🎯 BOWLER
+      <strong id="bowler">-</strong>
+    </div>
+  </div>
+
+  <div class="scoreCard">
+    <strong id="score">0</strong>/<span id="wicket">0</span>
+    <small id="target"></small>
+  </div>
+
+  <div class="need" id="need"></div>
+  <div class="comment" id="comment">Waiting...</div>
+  <div id="connectionStatus" class="connection">🟢 Connected</div>
+
+  <h3 id="turn">Waiting...</h3>
+  <div id="nums" class="nums"></div>
+
+  <div class="history">
+    <h4>Ball-by-ball</h4>
+    <div id="history"></div>
+  </div>
+</section>
+
+<section id="result" class="screen">
+  <div class="trophy" id="trophy">🏆</div>
+  <h1 id="winner"></h1>
+  <p id="reason"></p>
+  <div class="final" id="final"></div>
+
+  <button class="primary wide" id="newGameBtn">NEW GAME</button>
+  <button class="secondary wide" id="homeBtn">HOME</button>
+</section>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

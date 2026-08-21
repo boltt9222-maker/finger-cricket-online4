@@ -1,0 +1,14 @@
+name = "finger-cricket-online-v3"
+main = "src/index.js"
+compatibility_date = "2026-08-21"
+
+[assets]
+directory = "./public"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "GameRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameRoom"]
